@@ -1,0 +1,1 @@
+direction = clamp(direction, 240, 300)

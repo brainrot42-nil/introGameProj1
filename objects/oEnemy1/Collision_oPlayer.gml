@@ -1,0 +1,1 @@
+inflictDmg(30)

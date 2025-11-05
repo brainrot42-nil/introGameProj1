@@ -1,0 +1,1 @@
+if(y > (768 + sprite_yoffset)) instance_destroy()

@@ -1,0 +1,1 @@
+audio_play_sound(sndExplosion1, 1, false)
